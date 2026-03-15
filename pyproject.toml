@@ -21,8 +21,8 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/QLYYLQ/airtop-lite"
-Repository = "https://github.com/QLYYLQ/airtop-lite"
+Homepage = "https://github.com/ayanami-browser-pilot/airtop-lite"
+Repository = "https://github.com/ayanami-browser-pilot/airtop-lite"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/airtop_lite"]
